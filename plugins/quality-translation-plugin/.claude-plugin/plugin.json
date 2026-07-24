@@ -1,0 +1,8 @@
+{
+  "name": "quality-translation-plugin",
+  "description": "Translate documents and text with real translation quality (not word-for-word) across Catalan, English, Spanish, French and German.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Victor Paniello"
+  }
+}
